@@ -1,2 +1,2 @@
-# Modelos_de_Bosting-AVD-
+# Modelos_de_Bosting-AVD
 Tema 5

@@ -21,7 +21,7 @@ O Red vence **67.4%** das lutas — mas intuição e favoritismo têm viés. O o
 
 | Item | Detalhe |
 |---|---|
-| Fonte | UFC Fight Data (local) |
+| Fonte | [UFC Fight Data — Kaggle](https://www.kaggle.com/datasets/mdabbert/ultimate-ufc-dataset) |
 | Total de lutas | 6.012 |
 | Lutas usadas no modelo | 2.486 (após parse e remoção de nulos) |
 | Target | `red_win` — 1 se Red venceu, 0 se Blue venceu |
